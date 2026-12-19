@@ -2,7 +2,7 @@
 
 Обновлено: 2026-12-19
 Репозиторий: `~/za-khrista-postradavshie` (ветка `main`)
-GitHub: `https://github.com/Arma-fedora/za-khrista-postradavshie` (private),
+GitHub: `https://github.com/Arma-fedora/za-khrista-postradavshie` (публичный),
 remote `origin` = `git@github.com:Arma-fedora/za-khrista-postradavshie.git`
 (SSH).
 Коммиты: `273e9a0` — Initial commit (инфраструктура, ТЗ v1.1, старт
@@ -75,7 +75,6 @@ TASK-0001); ветка `main` запушена. Коммиты/push выполн
   (ответ «не знаю»); документальное подтверждение прав на публикацию и режима
   персональных данных (со слов владельца — «можно публиковать всё», «всё
   публично»).
-- Сделать репозиторий публичным или оставить private (сейчас private).
 
 ## Следующий шаг (конкретно)
 

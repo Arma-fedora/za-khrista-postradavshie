@@ -5,8 +5,9 @@
 
 ## 2026-12-19 — Публикация репозитория на GitHub
 
-- Создан приватный репозиторий `Arma-fedora/za-khrista-postradavshie`
-  (https://github.com/Arma-fedora/za-khrista-postradavshie); remote `origin`
+- Создан репозиторий `Arma-fedora/za-khrista-postradavshie`
+  (https://github.com/Arma-fedora/za-khrista-postradavshie); по решению
+  владельца 2026-12-19 видимость изменена с private на public; remote `origin`
   подключён по SSH.
 - Первый коммит `273e9a0` («Initial commit: инфраструктура проекта, ТЗ v1.1,
   старт TASK-0001», 41 файл) отправлен в ветку `main`.

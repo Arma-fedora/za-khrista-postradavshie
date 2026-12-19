@@ -65,9 +65,10 @@
 - Live-эндпоинт `fcswidget.pstgu.ru/json.php`: HTTP 200, 20 записей,
   Content-Type `application/json; charset=utf-8`.
 - Git: первый коммит `273e9a0` (41 файл, ветка `main`) отправлен в GitHub
-  `Arma-fedora/za-khrista-postradavshie` (private) по SSH; remote `origin`
-  настроен. Permission на commit/push временно снимались по прямому указанию
-  владельца 2026-12-19 и возвращены обратно.
+  `Arma-fedora/za-khrista-postradavshie` (публичный по решению владельца
+  2026-12-19) по SSH; remote `origin` настроен. Permission на commit/push
+  временно снимались по прямому указанию владельца 2026-12-19 и возвращены
+  обратно.
 - Тесты приложения не запускались — кода приложения нет.
 
 ## Что не сделано / не начато
