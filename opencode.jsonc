@@ -10,6 +10,8 @@
   // Базовая дисциплина для всех агентов проекта.
   // Коммиты, push и разрушительные git-операции выполняет только владелец вручную.
   "permissions": [
+    { "action": "shell", "resource": "git commit*", "effect": "deny" },
+    { "action": "shell", "resource": "git push*", "effect": "deny" },
     { "action": "shell", "resource": "git reset --hard*", "effect": "deny" },
     { "action": "shell", "resource": "git clean -f*", "effect": "deny" }
   ]
