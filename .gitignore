@@ -1,0 +1,24 @@
+# Секреты и локальные настройки
+local/
+.env
+.env.*
+!.env.example
+.opencode/secrets/
+*.key
+*.pem
+
+# Кэши, окружения и сборочные артефакты (стек приложения ещё не выбран)
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+node_modules/
+dist/
+build/
+coverage/
+
+# ОС и редакторы
+.DS_Store
+*.swp
